@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mateus F Carvalho | Portfólio</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Fonte moderna -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-content">
+        <div class="text">
+          <h1>Mateus F Carvalho</h1>
+          <p>Design para redes sociais • Social Media</p>
+        </div>
+
+        <div class="profile">
+          <img src="./imgs/ia1.png" alt="Foto do Autor" />
+        </div>
+      </div>
+    </header>
+
+    <section class="filtro">
+      <h2>Acompanhe alguns de meus Trabalhos.</h2>
+      <button onclick="filtrar('todos')" class="active">Todos</button>
+      <button onclick="filtrar('papelaria')">Papelaria</button>
+      <button onclick="filtrar('restaurante')">Restaurante</button>
+      <button onclick="filtrar('moda')">Moda</button>
+    </section>
+
+    <section id="portfolio" class="portfolio"></section>
+
+    <!-- Modal -->
+    <div id="modal" class="modal" onclick="fecharModal()">
+      <img id="modalImg" />
+    </div>
+
+    <footer>
+      <p>Contato: Mateusfc2004@gmail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
