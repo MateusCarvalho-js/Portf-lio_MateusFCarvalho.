@@ -7,18 +7,30 @@
 
     <link rel="stylesheet" href="style.css" />
 
-    <!-- Fonte moderna -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
   </head>
+
   <body>
     <header class="header">
-      <div class="header-content">
+      <div class="container header-content">
         <div class="text">
           <h1>Mateus F Carvalho</h1>
           <p>Design para redes sociais • Social Media</p>
+          <div>
+            <a
+              style="
+                list-style: none;
+                text-decoration: none;
+                color: #0f0;
+                font-weight: 600;
+              "
+              href="#trabalhos"
+              >Ver Projetos e Trabalhos ↓</a
+            >
+          </div>
         </div>
 
         <div class="profile">
@@ -27,23 +39,80 @@
       </div>
     </header>
 
-    <section class="filtro">
-      <h2>Acompanhe alguns de meus Trabalhos.</h2>
-      <button onclick="filtrar('todos')" class="active">Todos</button>
-      <button onclick="filtrar('papelaria')">Papelaria</button>
-      <button onclick="filtrar('restaurante')">Restaurante</button>
-      <button onclick="filtrar('moda')">Moda</button>
+    <!-- SOBRE -->
+    <section class="sobre">
+      <div class="container sobre-container">
+        <div class="sobre-texto">
+          <h2>Sobre mim</h2>
+
+          <p>
+            Me chamo <strong>Mateus Carvalho</strong>, tenho 22 anos e sou
+            designer gráfico especializado em criação de artes para redes
+            sociais. Com mais de 2 anos de experiência, ajudo empresas a se
+            destacarem visualmente e aumentarem seus resultados com designs
+            estratégicos.
+          </p>
+
+          <p>
+            Sou de Santo Antônio de Lisboa - PI e trabalho com foco em
+            qualidade, comunicação visual eficiente e resultados reais para cada
+            cliente.
+          </p>
+        </div>
+
+        <div class="sobre-img">
+          <img src="./imgs/MTS.png" alt="Imagem do autor" />
+        </div>
+      </div>
     </section>
 
-    <section id="portfolio" class="portfolio"></section>
+    <!-- FILTRO -->
+    <section class="filtro">
+      <h2 id="trabalhos">Meus Trabalhos</h2>
 
-    <!-- Modal -->
-    <div id="modal" class="modal" onclick="fecharModal()">
+      <div class="filtro-buttons">
+        <button data-filter="todos" class="active">Todos</button>
+        <button data-filter="comida">Comida</button>
+        <button data-filter="restaurante">Restaurante</button>
+        <button data-filter="moda">Moda</button>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio container"></section>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
       <img id="modalImg" />
     </div>
+    <!-- contact -->
+    <a
+      href="https://wa.me/5589981528579?text=Ol%C3%A1%20venho%20atrav%C3%A9s%20do%20seu%20Portf%C3%B3lio,%20gostei%20do%20seu%20trabalho%20e%20queria%20saber%20mais%20sobre.%20"
+      style="text-decoration: none"
+    >
+      <button
+        style="
+          width: 100%;
+          background-color: #25d366;
+          color: white;
+          display: inline-block;
+          margin: auto auto;
+          padding: 12px;
+          font-weight: 600;
+          border: none;
+          cursor: pointer;
+          border-radius: 8px;
+        "
+      >
+        💬 Fale comigo
+      </button>
+    </a>
 
     <footer>
       <p>Contato: Mateusfc2004@gmail.com</p>
+      <p style="color: rgba(177, 11, 11, 0.842)">
+        Este portfólio está em fase de desenvolvimento.
+      </p>
     </footer>
 
     <script src="script.js"></script>
